@@ -15,3 +15,13 @@ firebase api를 용이하게 쓸 수 있도록 만든 함수를 명세하기 위
     - password: 로컬 로그인 다이얼로그에서 입력받은 패스워드입니다.
     - closeDialog: 모달 창을 닫는 함수입니다. 모달 창을 보여주기 위한 상태값을 `false`로 만드는 로직이 있어야 합니다. 현재 세션에서 로그인을 완료한 후 로컬 로그인 모달 창을 닫기 위해 필요합니다.
     - signInAction: redux의 인증 상태를 변경하기 위한 액션 크리에이터 함수입니다. thunk 함수 내부에서 비동기 처리가 모두 끝난 후, 해당 액션을 dispatch 하기 위해 필요합니다.
+
+  - 반환값
+    
+    null을 반환합니다.
+
+  - 사용 예시)
+
+    ```js
+      dispatch(handleSignInWithEmailAndPassword(email, password, closeDialog, signInAction));
+    ```
