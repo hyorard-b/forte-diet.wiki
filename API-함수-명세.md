@@ -20,7 +20,7 @@ firebase api를 용이하게 쓸 수 있도록 만든 함수를 명세하기 위
     
     null을 반환합니다.
 
-  - 사용 예시)
+  - 사용 예시
 
     ```js
       dispatch(handleSignInWithEmailAndPassword(email, password, closeDialog, signInAction));
