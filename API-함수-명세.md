@@ -74,8 +74,8 @@ firebase의 firestore api 관련 함수들입니다. `src/api/firestore.js`에�
   끼니 포스팅을 위한 비동기 함수입니다. 포스팅 페이지에서 submit 시, 이 함수를 호출합니다. firestore에 해당 날짜 dietMenu의 meal 배열에 해당 데이터를 추가합니다.
 
   - 매개변수
-    - currentUser: 현재 로그인된 유저의 정보를 담은 객체입니다. 유저의 uid를 추출하여 users 테이블에서 해당 유저의 document를 가져오기 위해 사용됩니다.
-    - mealData: 끼니 포스팅 페이지에서 입력된 끼니 정보를 담은 객체입니다.
+    - currentUser: 현재 로그인된 유저의 정보를 담은 객체입니다. 유저의 `uid`를 추출하여 users 테이블에서 해당 유저의 document를 가져오기 위해 사용됩니다.
+    - mealData: 끼니 포스팅 페이지에서 입력된 끼니 정보를 담은 객체입니다. 객체 안의 `date` 필드는 dietMenu를 식별하거나, 없을 시 새로운 dietMenu를 만드는 데 사용되므로 필수로 들어가야 합니다.
 
   - 반환값
     
@@ -84,6 +84,6 @@ firebase의 firestore api 관련 함수들입니다. `src/api/firestore.js`에�
   - 사용 예시
 
   ```js
-    handlePostMeal(currentUser, { date: '0413', isPublic: true, calorie: 400, type:'lunch', ... });
+    handlePostMeal(currentUser, { date: '210413', isPublic: true, calorie: 400, type:'lunch', ... });
   ```
 
