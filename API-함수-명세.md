@@ -4,7 +4,7 @@ firebase api를 용이하게 쓸 수 있도록 만든 함수를 명세하기 위
 
 ## 인증 관련 함수 
 
-`src/api/auth.js`에서 import할 수 있습니다.
+firebase의 authentication api 관련 함수들입니다. `src/api/auth.js`에서 import할 수 있습니다.
 
 1. `handleSignInWithEmailAndPassword(email, password, signInAction)`
 
@@ -64,3 +64,26 @@ firebase api를 용이하게 쓸 수 있도록 만든 함수를 명세하기 위
     ```js
       dispatch(handleSignOut(signOutAction());
     ```
+
+## firestore 관련 함수
+
+firebase의 firestore api 관련 함수들입니다. `src/api/firestore.js`에서 import할 수 있습니다.
+
+1. `PostMeal(currentUser, mealData)`
+
+  끼니 포스팅을 위한 비동기 함수입니다. 포스팅 페이지에서 submit 시, 이 함수를 호출합니다. firestore에 해당 날짜 dietMenu의 meal 배열에 해당 데이터를 추가합니다.
+
+  - 매개변수
+    - currentUser: 현재 로그인된 유저의 정보를 담은 객체입니다. 유저의 uid를 추출하여 users 테이블에서 해당 유저의 document를 가져오기 위해 사용됩니다.
+    - mealData: 끼니 포스팅 페이지에서 입력된 끼니 정보를 담은 객체입니다.
+
+  - 반환값
+    
+    포스팅에 성공할 시 `true`를, 실패할 시 에러 객체를 리턴합니다.
+
+  - 사용 예시
+
+  ```js
+    handlePostMeal(currentUser, { date: '0413', isPublic: true, calorie: 400, type:'lunch', ... });
+  ```
+
