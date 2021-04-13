@@ -13,4 +13,4 @@
 3. 회의
 
 - [회의록](https://github.com/hyorard-b/forte-diet/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [스크럼 [not yet]]()
+- [스크럼](https://github.com/hyorard-b/forte-diet/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%AF%B8%ED%8C%85%EB%A1%9D)
