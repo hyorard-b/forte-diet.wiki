@@ -1,6 +1,6 @@
 1. 서비스
 
-- [요구사항 기술서 [not yet]]()
+- [요구사항 기술서](https://github.com/hyorard-b/forte-diet/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EA%B8%B0%EC%88%A0%EC%84%9C)
 - [기술 스택 [not yet]]()
 - [프로젝트 구조도](https://github.com/hyorard-b/forte-diet/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0%EB%8F%84)
 - [API 함수 명세](https://github.com/hyorard-b/forte-diet/wiki/API-%ED%95%A8%EC%88%98-%EB%AA%85%EC%84%B8)
